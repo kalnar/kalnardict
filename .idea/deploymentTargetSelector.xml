@@ -6,10 +6,6 @@
         <option name="selectionMode" value="DROPDOWN" />
         <DialogSelection />
       </SelectionState>
-      <SelectionState runConfigName="when_import_dictionary_display_then_navigate_to_registry()">
-        <option name="selectionMode" value="DROPDOWN" />
-        <DialogSelection />
-      </SelectionState>
       <SelectionState runConfigName="DictionaryManagerScreenTest">
         <option name="selectionMode" value="DROPDOWN" />
         <DialogSelection />

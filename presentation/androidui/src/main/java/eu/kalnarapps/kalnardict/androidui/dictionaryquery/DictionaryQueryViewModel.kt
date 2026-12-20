@@ -201,9 +201,7 @@ class DictionaryQueryViewModel(
     }
 
     fun onQueryChanged(newQuery: TextFieldValue) {
-        viewModelScope.launch(dispatcherProvider.main()) {
-            _typedQuery.value = newQuery
-        }
+        _typedQuery.value = newQuery
     }
 
     fun onWordSelected(wordView: WordView) {
